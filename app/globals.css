@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+}
+
+/* Dark (default brand theme: near-black + gold) */
+[data-theme="dark"] {
+  --bg: #0c0c0d;
+  --surface: #17171a;
+  --text: #f2efe9;
+  --muted: #9a958c;
+  --accent: #c0c4cc;
+  --border: #2a2a2d;
+}
+
+/* Baby Blue (was Light) */
+[data-theme="baby-blue"] {
+  --bg: #e8f4f8;
+  --surface: #ffffff;
+  --text: #0a2535;
+  --muted: #4a6a7a;
+  --accent: #1a6e8e;
+  --border: #c5dde8;
+}
+
+/* White */
+[data-theme="white"] {
+  --bg: #ffffff;
+  --surface: #f7f7f7;
+  --text: #111111;
+  --muted: #6b6b6b;
+  --accent: #6b7078;
+  --border: #e2e2e2;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: var(--bg);
+}
+
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+}
